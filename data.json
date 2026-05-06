@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1778044225870,
+    "date": "5/6/2026, 12:10:25 PM",
+    "description": "beli bensin 500000",
+    "category": "transport",
+    "amount": 500000,
+    "advice": "Pengeluaran cukup besar, pertimbangkan untuk lebih menghemat biaya transportasi."
+  },
+  {
+    "id": 1778044242026,
+    "date": "5/6/2026, 12:10:42 PM",
+    "description": "beli bensin 50000",
+    "category": "transport",
+    "amount": 50000,
+    "advice": "Pengeluaran masih wajar dan dalam batas aman."
+  },
+  {
+    "id": 1778044285153,
+    "date": "5/6/2026, 12:11:25 PM",
+    "description": "beli bensin 50000",
+    "category": "transport",
+    "amount": 50000,
+    "advice": "Pengeluaran transport masih dalam batas wajar untuk kebutuhan rutin."
+  },
+  {
+    "id": 1778044458596,
+    "date": "5/6/2026, 12:14:18 PM",
+    "description": "makan siang 30000",
+    "category": "makanan",
+    "amount": 30000,
+    "advice": "Pengeluaran makan siang ini masih dalam batas wajar."
+  }
+]
